@@ -2,7 +2,7 @@
 
 开发者/游戏设计&开发
 
-- 🧊 **特效三维**：Three.js / Blender / Houdini
+- 🧊 **特效三维**：Blender / Houdini / Three.js
 - 🎬 **AE 插件**：会开源一些自己平时做的After Effects小插件
 
 ---
