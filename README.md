@@ -11,6 +11,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,kotlin,html,css,threejs,qt,latex,pycharm,androidstudio,nodejs,git,github,githubactions,powershell,windows,blender,autocad,photoshop,illustrator,aftereffects,premiere,audition&perline=12" alt="技术栈" />
+    <img src="https://skillicons.dev/icons?i=python,js,kotlin,html,css,threejs,qt,latex,pycharm,androidstudio,nodejs,git,github,githubactions,powershell,windows,blender,autocad,photoshop,illustrator,aftereffects,premiere,audition&perline=14" alt="技术栈" />
   </a>
 </p>
