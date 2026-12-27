@@ -1,6 +1,6 @@
 ### Hi! :wave: I'm AaronShawn
 
-开发者/逆向工程师
+开发者
 
 ---
 ### Profile Stats
