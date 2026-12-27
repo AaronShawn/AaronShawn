@@ -9,18 +9,10 @@
 
 [![AaronShawn's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AaronShawn&theme=tokyo-night&bg_color=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-### Skills & Tech
+### 🛠️ 技术栈
 
-💽 Language:
-<img alt="Static Badge" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000000">
-<img alt="Static Badge" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/GLSL-990000?style=flat&logo=webgl&logoColor=ffffff">
-
-🎇 Backend & Tools:
-<img alt="Static Badge" src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=ffffff&labelColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=ffffff&labelColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/PyQt5-41CD52?style=flat&logo=qt&logoColor=ffffff&labelColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=ffffff&labelColor=ffffff">
-<img alt="Static Badge" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=ffffff&labelColor=ffffff">
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,js,kotlin,html,css,threejs,qt,blender,androidstudio,latex,git,github,githubactions,windows,powershell,bash&perline=8" alt="技术栈" />
+  </a>
+</p>
