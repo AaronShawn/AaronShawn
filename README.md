@@ -2,8 +2,6 @@
 
 开发者/游戏设计&开发
 
-- 🤖 **AI Agent 工具**：Agent 工具
-- 📈 **量化交易**：量化交易策略、数据处理与回测验证
 - 🧊 **特效三维**：Three.js / Blender / Houdini
 - 🎬 **AE 插件**：会开源一些自己平时做的After Effects小插件
 
