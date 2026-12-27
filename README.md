@@ -9,10 +9,10 @@
 
 [![AaronShawn's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AaronShawn&theme=tokyo-night&bg_color=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-### Skill
+### 🛠️ 技术栈
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,js,kotlin,html,css,threejs,qt,latex,pycharm,androidstudio,nodejs,git,github,githubactions,powershell,windows,blender,autocad,photoshop,illustrator,aftereffects,premiere,audition&perline=8" alt="技术栈" />
+    <img src="https://skillicons.dev/icons?i=python,js,kotlin,html,css,threejs,qt,latex,pycharm,androidstudio,nodejs,git,github,githubactions,powershell,windows,blender,autocad,photoshop,illustrator,aftereffects,premiere,audition" alt="技术栈" />
   </a>
 </p>
