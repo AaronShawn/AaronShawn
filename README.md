@@ -1,9 +1,6 @@
 ### Hi! :wave: I'm AaronShawn
 
-- :milky_way: I build things across **real-time graphics, local AI tooling and quant research** — from a Schwarzschild black hole ray tracer to a zero-dependency GPT image studio.
-- :hammer_and_wrench: I love **local-first, zero-dependency, double-click-and-run** tools that just work on Windows.
-- :seedling: Currently exploring 「AI Agents & creative pipelines」 with Python · JavaScript · Kotlin · GLSL.
-- :blush: Glad to meet you — feel free to browse my repos or open an issue.
+nihao
 
 ### Profile Stats
 
